@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="pract1.css" />
+  </head>
+  <body>
+    <h1>hello world!</h1>
+
+    <div class="container">
+      <form id="shelterForm" action="/shelter">
+        <input name="user" type="text" placeholder="enter user" />
+        <input name="tweet" type="text" placeholder="enter tweet" />
+        <button>Post</button>
+      </form>
+
+      <h2><i>Tweets:</i></h2>
+
+      <ul id="msg"></ul>
+    </div>
+
+    <div class="container">
+      <form id="slideForm" action="slide">
+        <input name="newcar" type="text" placeholder="enter car brand" />
+        <button>Submit</button>
+      </form>
+      <h2><i>Your Car Brands:</i></h2>
+      <ul id="cars"></ul>
+    </div>
+
+    <script src="pract1.js"></script>
+  </body>
+</html>

@@ -1,0 +1,56 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  letter-spacing: 1px;
+}
+.container {
+  width: 90%;
+  margin: auto;
+  padding: 40px 10px;
+  border: 1px solid #e1e1e1;
+  border-radius: 10px;
+  margin-bottom: 70px;
+}
+
+h1 {
+  background: coral;
+  padding: 20px;
+  margin-bottom: 50px;
+  text-transform: capitalize;
+}
+
+form {
+  margin-left: 30px;
+  margin-bottom: 70px;
+}
+
+form input {
+  width: 200px;
+  outline: none;
+  padding: 5px;
+  font-size: 17px;
+  border-radius: 3px;
+  border: 1px solid gray;
+}
+
+form button {
+  padding: 6px;
+  width: 80px;
+  border: 1px solid gray;
+  border-radius: 5px;
+}
+
+h2 {
+  margin-left: 30px;
+  color: #555;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+#msg li,
+#cars li {
+  margin-left: 25px;
+  padding: 5px;
+  margin-top: 10px;
+  list-style: none;
+}
